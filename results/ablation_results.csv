@@ -1,0 +1,7 @@
+Ablation Experiment,Epistasis Module,Attention Module,Feature Count (K),R2 (Overall),Pearson r,RMSE,MAPE (%)
+Full EG-ATNet (Epistasis + Attention),True,True,500,0.1959,0.4642,1.6382,34.87
+Ablation: w/o Attention (Linear + Epistasis),True,False,500,0.146,0.4114,1.6882,36.19
+Ablation: w/o Epistasis (Linear + Attention),False,True,500,0.1068,0.3585,1.7266,40.19
+Feature Dimension K=100,True,True,100,0.0508,0.3153,1.7799,41.07
+Feature Dimension K=250,True,True,250,0.1008,0.3707,1.7323,38.2
+Feature Dimension K=1000,True,True,1000,0.1315,0.3883,1.7025,37.15

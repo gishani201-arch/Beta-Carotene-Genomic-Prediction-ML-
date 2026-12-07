@@ -1,0 +1,94 @@
+Genotype ID,beta_carotene_ug_g,cbsd_severity_score,cbsd_resistance_level,dual_selection_index,is_elite_dual_target
+CAS01,4.7,1.79,Resistant (Immune),0.86,False
+CAS73,4.7,3.08,Moderately Tolerant,-0.59,False
+CAS81,3.8,1.97,Resistant (Immune),0.17,False
+CAS89,3.8,1.79,Resistant (Immune),0.37,False
+CAS09,2.3,2.93,Moderately Tolerant,-1.73,False
+CAS25,3.1,1.25,Resistant (Immune),0.6,False
+CAS33,6.7,1.62,Resistant (Immune),2.14,True
+CAS41,2.5,2.54,Moderately Tolerant,-1.18,False
+CAS49,7.8,3.18,Moderately Tolerant,0.98,False
+CAS57,9.0,2.37,Moderately Tolerant,2.55,True
+CAS65,4.6,2.68,Moderately Tolerant,-0.2,False
+CAS02,4.5,3.13,Moderately Tolerant,-0.76,False
+CAS74,4.5,3.43,Susceptible (Rot Risk),-1.1,False
+CAS82,5.5,3.32,Susceptible (Rot Risk),-0.43,False
+CAS90,6.4,3.52,Susceptible (Rot Risk),-0.16,False
+CAS10,4.7,2.5,Moderately Tolerant,0.06,False
+CAS18,3.2,4.45,Susceptible (Rot Risk),-2.95,False
+CAS26,10.3,2.97,Moderately Tolerant,2.58,False
+CAS34,4.7,2.0,Moderately Tolerant,0.63,False
+CAS42,3.6,2.56,Moderately Tolerant,-0.61,False
+CAS50,1.3,3.93,Susceptible (Rot Risk),-3.4,False
+CAS58,3.4,1.04,Resistant (Immune),1.0,False
+CAS66,4.7,3.58,Susceptible (Rot Risk),-1.16,False
+CAS03,5.5,2.68,Moderately Tolerant,0.29,False
+CAS75,6.4,2.16,Moderately Tolerant,1.37,True
+CAS83,5.8,2.09,Moderately Tolerant,1.12,False
+CAS91,6.7,1.55,Resistant (Immune),2.22,True
+CAS11,4.0,2.2,Moderately Tolerant,0.02,False
+CAS19,4.7,2.42,Moderately Tolerant,0.15,False
+CAS27,6.8,2.16,Moderately Tolerant,1.59,True
+CAS35,7.4,2.4,Moderately Tolerant,1.64,True
+CAS43,9.1,1.34,Resistant (Immune),3.76,True
+CAS51,5.5,3.06,Moderately Tolerant,-0.13,False
+CAS59,6.4,4.54,Susceptible (Rot Risk),-1.31,False
+CAS67,4.6,2.52,Moderately Tolerant,-0.02,False
+CAS04,3.5,3.07,Moderately Tolerant,-1.23,False
+CAS76,5.5,3.94,Susceptible (Rot Risk),-1.13,False
+CAS84,4.5,4.78,Susceptible (Rot Risk),-2.62,False
+CAS92,5.3,2.68,Moderately Tolerant,0.18,False
+CAS12,3.7,2.76,Moderately Tolerant,-0.78,False
+CAS20,4.5,2.43,Moderately Tolerant,0.03,False
+CAS28,10.2,3.04,Moderately Tolerant,2.45,False
+CAS36,5.4,3.8,Susceptible (Rot Risk),-1.02,False
+CAS44,9.6,1.58,Resistant (Immune),3.77,True
+CAS52,3.8,2.45,Moderately Tolerant,-0.37,False
+CAS60,2.6,3.03,Moderately Tolerant,-1.68,False
+CAS68,2.9,1.86,Resistant (Immune),-0.2,False
+CAS05,0.4,3.33,Susceptible (Rot Risk),-3.22,False
+CAS77,3.8,3.09,Moderately Tolerant,-1.09,False
+CAS85,6.5,2.25,Moderately Tolerant,1.32,True
+CAS93,6.2,2.96,Moderately Tolerant,0.36,False
+CAS13,3.7,3.89,Susceptible (Rot Risk),-2.05,False
+CAS21,4.7,2.99,Moderately Tolerant,-0.49,False
+CAS29,4.7,3.19,Moderately Tolerant,-0.72,False
+CAS37,4.2,1.92,Resistant (Immune),0.44,False
+CAS45,4.7,2.29,Moderately Tolerant,0.3,False
+CAS53,8.7,3.09,Moderately Tolerant,1.57,False
+CAS61,7.4,3.3,Susceptible (Rot Risk),0.63,False
+CAS69,4.9,4.69,Susceptible (Rot Risk),-2.3,False
+CAS06,3.8,3.81,Susceptible (Rot Risk),-1.91,False
+CAS78,3.9,2.67,Moderately Tolerant,-0.57,False
+CAS86,7.2,2.96,Moderately Tolerant,0.9,False
+CAS94,5.1,2.79,Moderately Tolerant,-0.05,False
+CAS14,6.4,3.12,Moderately Tolerant,0.29,False
+CAS22,6.2,4.8,Susceptible (Rot Risk),-1.72,False
+CAS30,5.5,2.26,Moderately Tolerant,0.77,False
+CAS38,7.8,2.35,Moderately Tolerant,1.92,True
+CAS46,6.1,3.44,Susceptible (Rot Risk),-0.24,False
+CAS54,6.4,2.98,Moderately Tolerant,0.45,False
+CAS62,2.9,3.39,Susceptible (Rot Risk),-1.92,False
+CAS70,5.5,1.93,Resistant (Immune),1.14,False
+CAS07,7.6,3.04,Moderately Tolerant,1.03,False
+CAS79,6.4,1.52,Resistant (Immune),2.09,True
+CAS87,5.9,2.22,Moderately Tolerant,1.03,False
+CAS15,5.3,3.79,Susceptible (Rot Risk),-1.07,False
+CAS23,6.4,1.8,Resistant (Immune),1.78,True
+CAS31,3.2,2.68,Moderately Tolerant,-0.96,False
+CAS39,7.2,4.14,Susceptible (Rot Risk),-0.43,False
+CAS47,3.8,4.42,Susceptible (Rot Risk),-2.59,False
+CAS55,3.8,4.03,Susceptible (Rot Risk),-2.15,False
+CAS63,3.8,1.43,Resistant (Immune),0.78,False
+CAS71,3.8,2.87,Moderately Tolerant,-0.85,False
+CAS08,3.1,2.55,Moderately Tolerant,-0.87,False
+CAS80,5.5,2.15,Moderately Tolerant,0.89,False
+CAS88,5.5,1.25,Resistant (Immune),1.91,False
+CAS16,6.0,3.78,Susceptible (Rot Risk),-0.67,False
+CAS24,5.5,2.02,Moderately Tolerant,1.04,False
+CAS32,6.1,2.26,Moderately Tolerant,1.09,True
+CAS40,4.7,4.21,Susceptible (Rot Risk),-1.87,False
+CAS48,2.9,1.93,Resistant (Immune),-0.28,False
+CAS56,5.5,1.0,Resistant (Immune),2.19,False
+CAS64,3.6,3.69,Susceptible (Rot Risk),-1.88,False
+CAS72,5.5,2.79,Moderately Tolerant,0.17,False

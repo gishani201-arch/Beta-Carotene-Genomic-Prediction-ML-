@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Streamlit: Launch Genomic Web App",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "${workspaceFolder}/app/app.py",
+                "--server.port=8501"
+            ],
+            "jinja": true,
+            "justMyCode": true
+        },
+        {
+            "name": "Python: Run Benchmarks",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments/run_benchmarks.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python: Run Unit Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/tests/test_pipeline.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python: Run Ablations",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments/run_ablations.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python: Run Data Pipeline",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/data_pipeline.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
